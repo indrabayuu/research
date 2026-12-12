@@ -1,0 +1,24 @@
+# Published manuscripts: publisher copyright, link instead of committing
+paper/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+
+# Large third-party downloads (see each research README)
+mental-health-frames/embeddings/
+
+# Files regenerated when notebooks are re-run
+notebooks/**/*.xlsx
+notebooks/**/new-*.csv
